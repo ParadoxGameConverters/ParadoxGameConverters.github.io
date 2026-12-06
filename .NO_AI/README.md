@@ -1,7 +1,7 @@
 AI-ASSISTED CONTRIBUTIONS
 =========================
 
-This project does not accept low-effort, AI-generated pull requests.
+PGCG does not accept low-effort, AI-generated pull requests.
 
 You may use AI tools (LLMs, code assistants, autocompletion) as a
 helper, but you are the author of everything you submit:
@@ -17,6 +17,8 @@ Pull request and issue text must be written by you, not by an LLM.
 Write it yourself, in English, even if you think your English is bad.
 Trust us, we prefer your writing to the LLM's voice.
 
-Note: This project allows supervised AI assistance at the discretion
-of its team leader. Other ParadoxGameConverters projects may still
+Note: Specific project allow supervised AI assistance at the discretion
+of their team leaders. Other ParadoxGameConverters projects may still
 forbid AI entirely, so check their rules before contributing there.
+
+TLDR; This is all a very elaborate way to say "No slop PRs please."
