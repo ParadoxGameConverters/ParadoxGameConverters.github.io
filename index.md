@@ -36,6 +36,7 @@ Latest release: [1.0 de Navarra](https://github.com/ParadoxGameConverters/CK2ToE
 [Wiki](https://ck2.paradoxwikis.com/CK2_To_EU4_Converter)  
 
 ### EU5 to Vic3
+![EU5 to Vic3 Banner](/images/EU5ToVic3Banner.png)  
 Latest release: [0.1 Aardvark](https://github.com/ParadoxGameConverters/EU5ToVic3/releases/latest) (EU5 1.4, Vic3 1.15)  
 [Paradox Forums](https://forum.paradoxplaza.com/forum/threads/eu5-to-vic3-converter.1866690/)  
 [Wiki](https://eu5.paradoxwikis.com/EU5_To_Vic3_Converter)  
